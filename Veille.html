@@ -1,21 +1,110 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<title>Portfolio</title>
-<ul>
-         <li><a href="Acceuil.html">Acceuil</a></li>
-        <li><a href="Experience.html">Experience</a></li>
-        <li><a href="Projet.html">Projet</a></li>
-        <li><a href="contact.html">Contacte</a></li>
-        <li><a href="Veille.html">Veille</a></li>
-    </ul>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veille | Portfolio de Nayel Sabeur</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<h1>Veille</h1>
 <body>
+
+  <!-- Menu de navigation (le même sur toutes les pages) -->
+  <nav>
+    <ul class="menu">
+      <li><a href="Acceuil.html">Accueil</a></li>
+      <li><a href="Stages.html">Stages</a></li>
+      <li><a href="Projet.html">Projets</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="Veille.html">Veille</a></li>
+    </ul>
+  </nav>
+
+  <h1>Veille</h1>
+  <p class="intro">Thème : l'informatique et la cybersécurité dans l'automobile. Actualités de novembre et décembre 2026.</p>
+
+  <!-- Les numéros [1], [2]... sont des liens vers les sources de la liste en bas de page -->
+  <section class="veille">
+    <p>
+      Une voiture moderne contient des millions de lignes de code, se connecte à Internet et
+      échange des données. Voici trois sujets informatiques que je suis, avec les informations les
+      plus récentes. Les numéros entre crochets renvoient aux sources en bas de page.
+    </p>
+
+    <!-- Partie 1 -->
+    <h2>1. Le véhicule défini par logiciel et les mises à jour à distance</h2>
+    <p>
+      L'automobile est déjà largement logicielle, et elle va l'être encore plus avec le « véhicule défini
+      par logiciel » (SDV, Software Defined Vehicle). Une conséquence directe : les mises à jour
+      à distance, dites OTA (Over The Air), seront plus fréquentes.<sup><a href="#s1">[1]</a></sup>
+    </p>
+    <ul>
+      <li>Le 1er décembre 2026, l'équipementier ZF a présenté Digital Toolbox, une plateforme de services numériques vendue en mode SaaS. Elle couvre notamment le diagnostic, la cybersécurité et les mises à jour à distance des véhicules industriels définis par logiciel.<sup><a href="#s2">[2]</a></sup></li>
+      <li>Le 20 novembre 2026, un article rappelle que la cybersécurité doit accompagner le véhicule connecté pendant toute sa durée de vie, et que le middleware (la couche entre le matériel et les applications) est devenu un terrain de compétition entre constructeurs.<sup><a href="#s4">[4]</a></sup></li>
+      <li>En septembre 2026, Renault a présenté à l'IAA Transportation de Hanovre le Trafic Van E-Tech electric, son premier véhicule défini par logiciel.<sup><a href="#s3">[3]</a></sup></li>
+      <li>Rappel : Stellantis a indiqué avoir réalisé 94 millions de mises à jour OTA en 2023. Le règlement ONU n° 156 encadre ces mises à jour : si l'une d'elles échoue, le système doit pouvoir restaurer l'ancienne version.<sup><a href="#s1">[1]</a></sup></li>
+    </ul>
+
+    <!-- Partie 2 -->
+    <h2>2. La cybersécurité des voitures connectées</h2>
+    <p>
+      Selon le rapport 2026 d'Upstream Security, 494 incidents de cybersécurité automobile ont été
+      recensés en 2025, et les attaques par ransomware représentent 44 % du total.
+      Il y avait 876 millions de véhicules connectés dans le monde fin 2025.<sup><a href="#s9">[9]</a></sup>
+      Les dernières semaines montrent que les attaques visent aussi les entreprises autour de la voiture.
+    </p>
+    <ul>
+      <li>Le 14 décembre 2026, le Journal de l'Automobile rappelle que les concessions sont des portes d'entrée vers les données des clients et les systèmes d'immatriculation. Le 13 novembre, un groupe alsacien d'une quarantaine de concessions aurait été visé par une fuite de données massive.<sup><a href="#s8">[8]</a></sup></li>
+      <li>Le 7 décembre 2026, Google a révélé une faille critique dans Android Automotive, son système d'exploitation pour voitures. Elle a reçu un score de 9,8 sur 10 et peut être exploitée à distance, sans intervention du conducteur. Un correctif existe dans le bulletin de sécurité de décembre 2026.<sup><a href="#s5">[5]</a></sup> Au 8 décembre, aucune voiture commercialisée utilisant Android Automotive 17 n'était publiquement confirmée, ce qui limite la portée de la faille pour l'instant.<sup><a href="#s6">[6]</a></sup></li>
+      <li>Le 6 décembre 2026, Avatacar, spécialiste français de l'entretien automobile et des pneus en ligne, a confirmé une cyberattaque : des données de clients ont été volées (noms, adresses, emails, téléphones, historiques d'achats et informations sur les véhicules).<sup><a href="#s7">[7]</a></sup></li>
+      <li>Le 3 décembre 2026, un pirate a revendiqué une fuite et menacé de diffuser 15 000 enregistrements commerciaux liés au réseau Toyota France.<sup><a href="#s6">[6]</a></sup></li>
+      <li>Le 23 novembre 2026, Nissan a confirmé une cyberattaque : une partie de son système informatique de diagnostic a été suspendue, et des réparations étaient bloquées depuis dix jours à la date de l'article.<sup><a href="#s6">[6]</a></sup></li>
+      <li>Côté protection : les règlements ONU R155 (cybersécurité) et R156 (mises à jour logicielles) fixent des exigences aux constructeurs.<sup><a href="#s11">[11]</a></sup> Les bonnes pratiques sont proches de celles d'un système d'information : mises à jour de sécurité, segmentation du réseau, puces qui n'exécutent que des logiciels signés, et tests d'intrusion réguliers.<sup><a href="#s10">[10]</a></sup></li>
+    </ul>
+
+    <!-- Partie 3 -->
+    <h2>3. L'IA, la conduite autonome et les robotaxis</h2>
+    <p>
+      La conduite autonome repose sur des capteurs et des algorithmes d'intelligence artificielle.
+      Les robotaxis arrivent en Europe, mais toujours sous surveillance.
+    </p>
+    <ul>
+      <li>Fin novembre 2026, le conducteur de sécurité reste la norme dans les services ouverts au public en Europe. Aux États-Unis, Waymo annonçait en septembre plus d'un demi-million de courses par semaine, et Tesla propose des courses sans conducteur à Houston depuis le 18 avril 2026.<sup><a href="#s12">[12]</a></sup></li>
+      <li>À Londres, Uber et Wayve proposent des trajets en robotaxi depuis septembre 2026, avec un conducteur de sécurité à bord.<sup><a href="#s12">[12]</a></sup></li>
+      <li>À Zagreb, un service payant avec un opérateur au poste de conduite existe depuis avril 2026. Depuis le 10 septembre 2026, des essais entièrement sans chauffeur ont lieu avec des passagers invités sur un parcours de 22 km.<sup><a href="#s13">[13]</a></sup></li>
+      <li>En France, aucun service commercial de robotaxi n'était autorisé en novembre 2026.<sup><a href="#s14">[14]</a></sup></li>
+      <li>Pony.ai vise 2 000 robotaxis en Europe avec Uber. Stellantis teste au Luxembourg avec le même partenaire, pour un déploiement à grande échelle annoncé en 2029.<sup><a href="#s14">[14]</a></sup></li>
+      <li>En juin 2026, le Forum mondial pour l'harmonisation des règlements sur les véhicules (WP.29) a adopté le premier cadre de règles mondial pour les véhicules entièrement autonomes.<sup><a href="#s15">[15]</a></sup></li>
+    </ul>
+
+    <h2>Ce que j'en retiens</h2>
+    <p>
+      Une voiture est devenue un ordinateur sur roues : on y retrouve les mêmes questions que dans
+      un système d'information, comme les mises à jour, la sécurité du réseau et la protection des données.
+      Les attaques de novembre et décembre 2026 visent aussi les concessions, les garages et les constructeurs,
+      et pas seulement les voitures. Une attaque sur un véhicule peut en plus avoir des conséquences physiques.
+    </p>
+
+    <!-- Sources : chaque id (s1, s2...) correspond au lien [1], [2]... du texte -->
+    <h2>Mes sources</h2>
+    <ol>
+      <li id="s1"><a href="https://journalauto.com/constructeurs/vehicules-definis-par-logiciel-lenvol-des-mises-a-jour/" target="_blank">Journal de l'Automobile : véhicules définis par logiciel, l'envol des mises à jour (mars 2026)</a></li>
+      <li id="s2"><a href="https://www.auto-infos.fr/article/le-vehicule-industriel-defini-par-logiciel-prend-forme-chez-zf.294669" target="_blank">Auto Infos : le véhicule industriel défini par logiciel prend forme chez ZF (1er décembre 2026)</a></li>
+      <li id="s3"><a href="https://www.auto-infos.fr/software-defined-vehicle-sdv/" target="_blank">Auto Infos : dossier software defined vehicle (Renault Trafic, 14 septembre 2026)</a></li>
+      <li id="s4"><a href="https://www.investies.fr/la-voiture-definie-par-logiciel-cinq-transformations-qui-reinventent-lautomobile" target="_blank">Investies : la voiture définie par logiciel, cinq transformations (20 novembre 2026)</a></li>
+      <li id="s5"><a href="https://www.auto-infos.fr/article/android-automotive-une-faille-de-securite-expose-les-voitures-connectees-a-des-attaques-a-distance.294765" target="_blank">Auto Infos : Android Automotive, une faille expose les voitures connectées (9 décembre 2026)</a></li>
+      <li id="s6"><a href="https://www.cyberattaque.org/android-automotive-faille-critique-cve-2026-58922/" target="_blank">Cyberattaque.org : faille critique dans Android Automotive (8 décembre 2026)</a></li>
+      <li id="s7"><a href="https://www.cyberattaque.org/avatacar-une-cyberattaque-expose-les-donnees-des-clients-et-de-leurs-vehicules/" target="_blank">Cyberattaque.org : Avatacar, une cyberattaque expose les données des clients (6 décembre 2026)</a></li>
+      <li id="s8"><a href="https://journalauto.com/distribution/distributeurs-automobiles-face-aux-cyberattaques-mieux-vaut-prevenir-que-guerir/" target="_blank">Journal de l'Automobile : distributeurs automobiles face aux cyberattaques (14 décembre 2026)</a></li>
+      <li id="s9"><a href="https://tech-insider.org/fr/cyberattaques-automobiles-494-incidents-225-pourcent-vehicules-connectes-2026/" target="_blank">Tech Insider : cyberattaques automobiles, rapport Upstream Security 2026</a></li>
+      <li id="s10"><a href="https://tuv.com/fr-fr/cybersecurite/articles/la-cybersecurite-dans-le-secteur-automobile" target="_blank">TÜV : les principaux risques liés aux véhicules définis par logiciel</a></li>
+      <li id="s11"><a href="https://www.incibe.es/sites/default/files/2024-06/INCIBE-CERT_VEHICLES_CYBERSECURITY_REGULATIONS_2024_GUIDE_v1.0_0.pdf" target="_blank">INCIBE-CERT : guide des règlements R155 et R156 (en anglais)</a></li>
+      <li id="s12"><a href="https://pasqualepillitteri.it/fr/news/38041/robotaxis-chauffeurs-de-taxi-chomage" target="_blank">Pasquale Pillitteri : les robotaxis vont-ils mettre les chauffeurs de taxi au chômage ? (30 novembre 2026)</a></li>
+      <li id="s13"><a href="https://mapatlas.eu/fr/blog/robotaxi-cities" target="_blank">MapAtlas : les villes avec taxis autonomes (octobre 2026)</a></li>
+      <li id="s14"><a href="https://digital-m.fr/horizon-geo/robotaxi-ia-2026/" target="_blank">Digital M : robotaxi, l'IA conduit-elle mieux que vous en 2026 ? (novembre 2026)</a></li>
+      <li id="s15"><a href="https://research.europarl.europa.eu/EPRS_BRI%282026%29796993" target="_blank">Parlement européen : les voitures autonomes dans l'UE</a></li>
+    </ol>
+    <p>Dernière mise à jour : 14 décembre 2026.</p>
+  </section>
+
 </body>
 </html>
-
-
-
-
